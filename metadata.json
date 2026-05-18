@@ -1,0 +1,9 @@
+{
+  "name": "TaskMate",
+  "description": "Platform manajemen tugas kelompok modern dengan fitur kolaborasi dan monitoring progress yang intuitif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "SUPABASE_AUTH",
+    "SUPABASE_DB"
+  ]
+}
